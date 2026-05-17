@@ -1,16 +1,36 @@
-## Hi there 👋
+# 手機連結
 
-<!--
-**a00680068/a00680068** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+這個 README 提供可直接複製到網頁、Markdown 或個人檔案中的手機連結範本，讓使用者在手機或支援通話功能的裝置上快速撥號、傳簡訊或開啟通訊軟體。
 
-Here are some ideas to get you started:
+## 常用連結格式
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| 目的 | 連結格式 | 範例 |
+| --- | --- | --- |
+| 撥打電話 | `tel:+國碼電話號碼` | `[撥打電話](tel:+886912345678)` |
+| 傳送簡訊 | `sms:+國碼電話號碼` | `[傳送簡訊](sms:+886912345678)` |
+| 傳送 Email | `mailto:帳號@example.com` | `[寄送 Email](mailto:hello@example.com)` |
+| 開啟 WhatsApp | `https://wa.me/國碼電話號碼` | `[WhatsApp 聯絡](https://wa.me/886912345678)` |
+| 開啟 LINE 官方帳號 | `https://lin.ee/官方帳號路徑` | `[LINE 聯絡](https://lin.ee/example)` |
+
+## HTML 範例
+
+```html
+<a href="tel:+886912345678" aria-label="撥打電話 +886 912 345 678">
+  撥打電話
+</a>
+```
+
+## Markdown 範例
+
+```markdown
+[撥打電話](tel:+886912345678)
+[傳送簡訊](sms:+886912345678)
+[寄送 Email](mailto:hello@example.com)
+```
+
+## 使用建議
+
+- 使用國際電話格式，例如 `+886912345678`，避免不同地區或裝置解析失敗。
+- 顯示文字應清楚描述動作，例如「撥打電話」或「傳送簡訊」，不要只寫「點我」。
+- 若連結會開啟第三方通訊服務，應在文字中標示服務名稱，例如「WhatsApp 聯絡」或「LINE 聯絡」。
+- 不要在公開頁面放置私人電話號碼；若需要公開聯絡方式，建議使用公司代表號、客服號碼或官方通訊帳號。
